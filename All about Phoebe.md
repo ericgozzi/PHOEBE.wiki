@@ -9,5 +9,6 @@
                A dance of space, both bold and bright.
 
 ## Geting started
-- [installation](./Installation.md)
+- [Installation](./Installation.md)
 
+## Cellular Automata
