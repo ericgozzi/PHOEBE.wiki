@@ -8,4 +8,7 @@ You can also visit PHOEBE on [food4Rhino](https://www.food4rhino.com/en/app/phoe
 # Discover PHOEBE
 Download the [example file](https://github.com/ericgozzi/PHOEBE/blob/main/EXAMPLE_PHOEBE.gh) to discover how to connect all the poems of PHOEBE.
 
+Pay a visit to her [website](https://phoebe.cosmicgarage.ch)
+
+
 ![](https://github.com/ericgozzi/PHOEBE/blob/main/images/phoebe_gh.png)
