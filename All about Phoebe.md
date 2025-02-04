@@ -8,7 +8,6 @@
                With every line, a form takes flight,
                A dance of space, both bold and bright.
 
-## Geting started
-- [Installation](./Installation.md)
 
-## Cellular Automata
+- [Getting started](./Getting-Started.md)
+- [Components](./Components.md)
