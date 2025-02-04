@@ -1,0 +1,4 @@
+- [All About PHOEBE](./All%20about%20Phoebe.md)
+- [Getting Started](./Getting-Started.md)
+- [Components](./Components.md)
+    - [Cellular Automata](./Components.md#cellular-automata)
