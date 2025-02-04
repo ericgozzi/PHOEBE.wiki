@@ -11,3 +11,4 @@
 
 - [Getting started](Getting-Started)
 - [Components](Components)
+    - [Cellular Automata](Components#cellular-automata)
