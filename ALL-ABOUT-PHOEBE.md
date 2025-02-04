@@ -1,4 +1,4 @@
-# ALL ABOUT PHOEBE
+# HOME
 
     PHOEBE:    Welcome, traveler, step inside,
                Where art and code in rhythm collide.
