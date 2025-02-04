@@ -9,5 +9,5 @@
                A dance of space, both bold and bright.
 
 
-- [Getting started](./Getting-Started.md)
-- [Components](./Components.md)
+- [Getting started](Getting-Started)
+- [Components](Components)
