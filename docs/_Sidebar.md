@@ -1,4 +1,0 @@
-- [All About PHOEBE](docs/All-about-Phoebe)
-- [Getting Started](docs/Getting-Started)
-- [Components](docs/Components)
-    - [Cellular Automata](docs/Components#cellular-automata)
